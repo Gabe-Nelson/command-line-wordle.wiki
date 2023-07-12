@@ -1,5 +1,3 @@
-# Command Line Wordle
-
 This is a recreation of [Wordle](https://www.nytimes.com/games/wordle/index.html) by Josh Wardle that is played in the command line.
 Key features of this recreation are the simple command line interface, the ability to choose from multiple wordsets, unlimited plays, and stat tracking.
 
