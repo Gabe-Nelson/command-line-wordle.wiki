@@ -1,4 +1,4 @@
-## Contents
+**Contents**
 
 * [Home](https://github.com/Gabe-Nelson/command-line-wordle/wiki)
 * [How to Play](https://github.com/Gabe-Nelson/command-line-wordle/wiki/Playing-the-Game)
